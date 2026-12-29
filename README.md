@@ -13,4 +13,4 @@ Data cleaning, exploratory analysis and visualization of the Titanic passenger d
 
 ## How to run
 
-The dataset is not included. Open the notebook in Google Colab and upload `titanic.csv` (Titanic training data) so it is available at `/content/titanic.csv`.
+Open the notebook in Google Colab, upload `titanic.csv` (included in this repository) to the session, then run all cells. 
